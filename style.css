@@ -118,6 +118,7 @@ button {
     padding: 0.6rem;
     border-radius: 20px;
     border: none;
+    height: fit-content;
     outline: none;
     font-size: 1rem;
 }
