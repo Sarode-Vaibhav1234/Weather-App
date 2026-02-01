@@ -1,0 +1,187 @@
+/* ---------------- GLOBAL RESET ---------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #3a7bd5, #3a6073);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
+
+/* ---------------- WRAPPER ---------------- */
+.wrapper {
+    width: 100%;
+    max-width: 420px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    padding: 1.5rem;
+    border-radius: 12px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+}
+
+/* ---------------- TABS ---------------- */
+.tabcontainer {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.2rem;
+}
+
+.tab {
+    flex: 1;
+    padding: 0.6rem;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.tab:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.current-tab {
+    background: #ffffff;
+    color: #333;
+    font-weight: bold;
+}
+
+/* ---------------- WEATHER CONTAINER ---------------- */
+.weather-container {
+    position: relative;
+}
+
+/* ---------------- HIDE / SHOW ---------------- */
+.grant-loc-container,
+.form-container,
+.loading-container,
+.user-info-container {
+    display: none;
+}
+
+.active {
+    display: block;
+}
+
+/* ---------------- GRANT LOCATION ---------------- */
+.grant-loc-container img {
+    margin: 1rem 0;
+}
+
+.grant-loc-container p {
+    margin-bottom: 1rem;
+}
+
+/* ---------------- BUTTONS ---------------- */
+button {
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+
+.loc-btn,
+.btn {
+    background: #ffffff;
+    color: #333;
+    padding: 0.6rem 1rem;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    transition: transform 0.2s, background 0.3s;
+}
+
+.loc-btn:hover,
+.btn:hover {
+    background: #f1f1f1;
+    transform: scale(1.05);
+}
+
+/* ---------------- SEARCH FORM ---------------- */
+.form-container {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.form-container input {
+    flex: 1;
+    padding: 0.6rem;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+/* ---------------- LOADING ---------------- */
+.loading-container img {
+    margin: 1rem 0;
+}
+
+/* ---------------- WEATHER INFO ---------------- */
+.user-info-container {
+    margin-top: 1rem;
+}
+
+.name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.name img {
+    width: 28px;
+}
+
+.user-info-container img[data-weather-icon] {
+    width: 80px;
+    margin: 0.5rem 0;
+}
+
+.temp {
+    font-size: 2.2rem;
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+/* ---------------- OTHER INFO ---------------- */
+.otherCard {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+.otherCard span {
+    flex: 1;
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+.otherCard img {
+    width: 35px;
+    margin-bottom: 0.3rem;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 480px) {
+    .wrapper {
+        margin: 1rem;
+    }
+
+    .otherCard {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+}

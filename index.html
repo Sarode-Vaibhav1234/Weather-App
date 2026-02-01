@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="wrapper">
+        <h1>WEATHER APP</h1>
+
+        <div class="tabcontainer">
+            <p class="tab" data-user-weather>Your Weather</p>
+            <p class="tab" data-search-weather>Search Weather</p>
+        </div>
+
+        <div class="weather-container">
+
+            <!-- Grant location access -->
+            <div class="grant-loc-container">
+                <img src="assets/location.png" width="80" height="80" />
+                <p>Grant Location Access to get Weather</p>
+                <button class="loc-btn">Grant Location Access</button>
+            </div>
+
+            <!-- Search form -->
+            <form class="form-container" data-searchForm>
+                <input type="text" placeholder="Enter city name" data-cityInput required />
+                <button class="btn">
+                    <img src="assets/search.png" width="20" height="20" />
+                </button>
+            </form>
+
+            <!-- Loading screen -->
+            <div class="loading-container">
+                <img src="assets/loading.gif" width="50" height="50" />
+                <p>Loading...</p>
+            </div>
+
+            <!-- Weather info -->
+            <div class="user-info-container">
+                <div class="name">
+                    <p data-city-name></p>
+                    <img data-country-icon />
+                </div>
+
+                <p data-weather-desc></p>
+                <img data-weather-icon />
+                <p class="temp" data-temp></p>
+
+                <div class="otherCard">
+                    <span>
+                        <img src="assets/wind.png" width="50" height="50" />
+                        <p data-wind-speed></p>
+                    </span>
+                    <span>
+                        <img src="assets/humidity.png" width="50" height="50" />
+                        <p data-humidity></p>
+                    </span>
+                    <span>
+                        <img src="assets/cloud.png" width="50" height="50" />
+                        <p data-cloudiness></p>
+                    </span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
